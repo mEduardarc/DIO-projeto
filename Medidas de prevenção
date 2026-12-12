@@ -1,0 +1,8 @@
+- Criar senhas longas e exclusivas.
+- Ativar autenticação multifator.
+- Limitar tentativas de login e aplicar atrasos progressivos.
+- Monitorar falhas de autenticação e padrões incomuns.
+- Desativar contas e serviços desnecessários.
+- Restringir o acesso por rede e por permissões.
+- Manter sistemas atualizados.
+- Fazer auditorias somente com autorização.
