@@ -1,0 +1,11 @@
+## Força bruta
+Consiste em realizar várias tentativas de autenticação para tentar descobrir uma combinação válida de usuário e senha.
+
+## Wordlist
+Lista de palavras utilizada em avaliações controladas de segurança. Para estudos, deve conter apenas dados de teste.
+
+## Password spraying
+Técnica que testa uma senha comum em várias contas. Pode gerar sinais de alerta nos registros de autenticação.
+
+Esses conceitos ajudam a entender por que senhas fortes, autenticação multifator, limites de tentativas e monitoramento são importantes.
+Baixei todos online e editei para fazer os testes.
