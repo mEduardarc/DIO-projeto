@@ -1,0 +1,11 @@
+## FTP
+O cenário demonstra o risco de um serviço FTP com autenticação fraca. Uma auditoria autorizada verificaria se as contas utilizam senhas adequadas e se o acesso está restrito.
+
+## DVWA
+O cenário demonstra o risco de um formulário de login sem controle de tentativas. O sistema deve limitar solicitações e registrar falhas de autenticação.
+
+## SMB
+O cenário demonstra como tentativas distribuídas entre várias contas podem indicar password spraying. O monitoramento de logs ajuda a reconhecer esse comportamento.
+
+## Registro sugerido
+Para cada teste real realizado no laboratório, registrar: objetivo, ambiente, data, observação, evidência e recomendação. Não incluir senhas reais ou dados pessoais.
