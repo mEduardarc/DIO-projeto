@@ -1,0 +1,10 @@
+## Estrutura proposta
+- Máquina virtual 1: Kali Linux
+- Máquina virtual 2: Metasploitable 2
+- DVWA: aplicação web vulnerável para estudo de formulários de login.
+
+## Isolamento
+As máquinas devem usar uma rede virtual isolada, sem exposição de serviços vulneráveis à internet ou a redes de terceiros. Os testes devem ocorrer somente em sistemas próprios e autorizados. Então habilitei a opção host-only em ambos sistemas.
+
+## Ferramentas
+VirtualBox, Kali Linux, Medusa, Metasploitable 2 e DVWA.
